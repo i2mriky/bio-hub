@@ -1,5 +1,5 @@
 {
- "version": 33,
+ "version": 35,
  "profile": {
   "name": "Nour Mohamed",
   "monogram": "NM*",
@@ -147,7 +147,7 @@
     "m3anyi",
     "02",
     "M3anyi",
-    "His quotes page · 1.1M views on one post"
+    "His quotes page · 2.2M views on one post"
    ]
   ]
  },
@@ -364,9 +364,9 @@
     "tag": "One post",
     "client": "M3anyi",
     "sector": "",
-    "value": "1.28M",
+    "value": "2.2M",
     "label": "Instagram views on one post",
-    "extra": "past 1M in about 4 days, plus 327K on TikTok · 56.6K likes, 16.4K shares",
+    "extra": "plus 1.6M on TikTok · 81K likes, 42K shares · Dec 2026",
     "enabled": true
    },
    {
@@ -374,9 +374,9 @@
     "tag": "Organic reach",
     "client": "M3anyi",
     "sector": "",
-    "value": "9.7M",
+    "value": "12.4M",
     "label": "views in 30 days, no ads",
-    "extra": "Instagram, TikTok and Pinterest, all organic",
+    "extra": "Instagram 6.69M, TikTok 5M, Pinterest 706K · Dec 2026",
     "enabled": true
    },
    {
@@ -444,9 +444,9 @@
     "tag": "TikTok, 28 days",
     "client": "M3anyi",
     "sector": "",
-    "value": "2.8M",
-    "label": "post views, +472%",
-    "extra": "Oct 4 to 31, versus the 28 days before",
+    "value": "5M",
+    "label": "post views, +40.1%",
+    "extra": "Nov 14 to Dec 11 · 8.6M in 60 days",
     "enabled": true
    },
    {
@@ -492,7 +492,7 @@
   ]
  },
  "tools": {
-  "enabled": true,
+  "enabled": false,
   "title": "Built in-house",
   "note": "Tools I made when the right one didn't exist.",
   "items": [
@@ -651,7 +651,7 @@
  "numbers": {
   "enabled": true,
   "title": "Numbers",
-  "period": "Last 30 days · Oct 4 – Nov 2, 2026",
+  "period": "Last 30 days · Nov 12 – Dec 11, 2026",
   "note": "Organic reach on M3anyi, the page I founded and run. No paid ads.",
   "headline": "views and impressions in the last 30 days, organic",
   "rows": [
@@ -659,63 +659,63 @@
     "id": "r4",
     "brand": "m3anyi",
     "platform": "instagram",
-    "value": "6.1M",
-    "raw": 6100000,
+    "value": "6.69M",
+    "raw": 6686097,
     "label": "views",
     "span": "30 days",
-    "growth": "+2,362% in October vs September",
+    "growth": "30 days to Dec 11",
     "details": [
      [
-      "October",
-      "5.9M views"
+      "Viewers",
+      "2.58M"
      ],
      [
-      "New followers, October",
-      "+12,809"
+      "From non-followers",
+      "5.89M"
      ],
      [
       "Followers",
-      "51,177"
+      "61.2K"
      ]
     ],
     "enabled": true,
-    "since": "2026-11-02"
+    "since": "2026-12-11"
    },
    {
     "id": "r2",
     "brand": "m3anyi",
     "platform": "tiktok",
-    "value": "2.8M",
-    "raw": 2800000,
+    "value": "5M",
+    "raw": 5000000,
     "label": "post views",
     "span": "28 days",
-    "growth": "+471.9%",
+    "growth": "+40.1%",
     "details": [
      [
-      "Profile views",
-      "36.8K"
-     ],
-     [
       "Likes",
-      "158.2K"
+      "233.1K"
      ],
      [
       "Shares",
-      "32.4K"
+      "45.2K"
+     ],
+     [
+      "Followers",
+      "55.3K"
      ]
     ],
     "enabled": true,
-    "since": "2026-10-31"
+    "since": "2026-12-11"
    },
    {
     "id": "r1",
     "brand": "m3anyi",
     "platform": "pinterest",
-    "value": "775.7K",
-    "raw": 775700,
+    "value": "706K",
+    "raw": 706000,
     "label": "impressions",
     "span": "30 days",
-    "growth": "",
+    "growth": "30 days to Nov 22",
     "details": [
      [
       "Engagements",
@@ -731,7 +731,7 @@
      ]
     ],
     "enabled": true,
-    "since": "2026-10-20"
+    "since": "2026-11-22"
    },
    {
     "id": "r3",
@@ -762,26 +762,26 @@
   "proofs": [
    {
     "id": "p1",
-    "value": "90.7K",
+    "value": "116.5K",
     "label": "followers on M3anyi's Instagram and TikTok",
     "enabled": true
    },
    {
     "id": "p2",
-    "value": "1.28M",
-    "label": "views on one Instagram post, plus 327K on TikTok",
+    "value": "2.2M",
+    "label": "views on one Instagram post, plus 1.6M on TikTok",
     "enabled": true
    },
    {
     "id": "p3",
-    "value": "+12.8K",
-    "label": "new Instagram followers in October",
+    "value": "3",
+    "label": "Instagram posts past 1M views",
     "enabled": true
    },
    {
     "id": "p4",
-    "value": "90%",
-    "label": "of October's Instagram views came from non-followers",
+    "value": "88%",
+    "label": "of the last 30 days' Instagram views came from non-followers",
     "enabled": true
    }
   ],
@@ -1041,11 +1041,11 @@
   },
   "live": {
    "enabled": true,
-   "since": "2026-11-02",
+   "since": "2026-12-11",
    "growth": 6,
    "days": 30,
    "autoPeriod": true,
-   "note": "Between monthly updates, the total and the line after the last real day grow from the last 30 days' level at +6% a month. Real data through Nov 2, 2026."
+   "note": "Between monthly updates, the totals grow from the last real level at +6% a month. Real totals through Dec 11, 2026 (Pinterest Nov 22); the daily line is real through Nov 2."
   }
  },
  "map": {
@@ -1161,23 +1161,23 @@
      },
      {
       "id": "f2",
-      "value": "6.1M",
+      "value": "6.69M",
       "title": "Instagram views",
-      "meta": "Last 30 days",
+      "meta": "Last 30 days, to Dec 11",
       "enabled": true
      },
      {
       "id": "f3",
-      "value": "1.28M",
+      "value": "2.2M",
       "title": "views on one post",
-      "meta": "Past 1M in about 4 days",
+      "meta": "Plus 1.6M on TikTok",
       "enabled": true
      },
      {
       "id": "f4",
-      "value": "2.8M",
+      "value": "5M",
       "title": "TikTok views",
-      "meta": "28 days, Oct 4–31",
+      "meta": "28 days, to Dec 11",
       "enabled": true
      },
      {
@@ -1489,7 +1489,7 @@
    "Design-itude Associates (DIA, a Cairo architecture and interior studio working for UK clients): Creative Lead & Spatial Visualizer, full-time on site, Mar 2024 – Jul 2026. He modelled and rendered UK houses and gardens (SketchUp + Lumion) and made their 3D films, took on-site measurements with the engineers, directed, shot and edited behind-the-scenes reels, ran their feed, carousels and decks, and built 360° virtual tours. 125+ exterior, landscape and interior projects in under 3 years; AI in the render pipeline made the concept stage 60%+ faster.",
    "Chiky Pop (F&B): naming, identity, packaging and UI, launched in 7 days, 100+ daily orders at peak; its staff uniform is still produced.",
    "Kshaf: Nour's own e-commerce store, from the name to a live store in 5 days, still running a year later.",
-   "M3anyi: Nour's own Arabic quotes and illustration page since 2017, grown with no ads. October 2026: 5.9M Instagram views (+2,362% on September) and +12,809 followers. Followers on Nov 2: 51.2K Instagram, 39.5K TikTok. Its top post passed 1M views in about 4 days (1.28M on Instagram + 327K on TikTok); 13 posts are past 100K on Instagram; 90% of October's views came from non-followers.",
+   "M3anyi: Nour's own Arabic quotes and illustration page since 2017, grown with no ads. Last 30 days to Dec 11, 2026: 6.69M Instagram views and 5M TikTok post views in 28 days (+40.1%; 8.6M in 60 days), plus 706K Pinterest impressions (30 days to Nov 22) = about 12.4M organic views a month. Followers on Dec 11: 61.2K Instagram + 55.3K TikTok = about 116.5K. Its top post has 2.2M views on Instagram + 1.6M on TikTok; three of its posts passed 1M views on Instagram; 88% of the last 30 days' Instagram views came from non-followers. October 2026 alone: +12,809 Instagram followers.",
    "Gray Museum: Nour's own surreal AI art brand; +170% Pinterest saves in 90 days.",
    "El Partyta: a party game Nour designed, wrote and built, published by NMRA: 20+ games, 3,000+ cards written in-house, one phone or online rooms. Live on Google Play since 27 Oct 2026 in 177 countries (the download button is in the Games section), plus a web version.",
    "@i2mriky: Nour's own page of design and AI explainers; its reels are built on his own reel engine (for example 'Why prices end in 99').",
@@ -1539,23 +1539,18 @@
   ],
   "site": [
    "First phone screen (v14.16): a moving wall of his real work (Chiky Pop, TAGG, Lamsa Plast, DROP, 69 The Avenue UK, M3anyi, El Partyta, Gray Museum, Golden Home, Shero Handmade, Kshaf, Milk Cup); tap any tile and that project opens. Under it: his photo, «Creative Director», 12+ years · 150+ projects · 6 countries, the line «You bring the idea. I turn it into a brand people remember, then I stay with you until it launches on the ground.» and «Restaurants, developers, factories and app founders come to me when they have something new to launch.». Under that, the box «Tell me what you're building» opens Ask NM* (this chat). Buttons: WhatsApp, Email, CV. Right after it comes Work by sector (first tab in the menu) so a visitor finds work from his own industry on the second screen.",
-   "Before/After: a drag slider. NIVEA MEN, a raw can on white turned into a campaign image (self-initiated concept).",
-   "High scores: his best numbers as cards, plus 'Built in-house', a rail of the 15 tools he built.",
+   "Before/After (v14.25): no longer its own section; it sits inside Services & skills → Photo & AI: a drag slider, NIVEA MEN, a raw can on white turned into a campaign image (self-initiated concept).",
+   "High scores: his best numbers as swipe cards (12.4M organic views in 30 days, a 2.2M post, 5M TikTok views in 28 days, 125+ UK projects…). The rail of web tools he built is no longer on the page (Build mentions them).",
    "Experience (after High scores): a small spinning globe with his clients' six countries (Egypt home, UK, USA, Lebanon, Kuwait, Saudi Arabia), then his two newest roles, DIA 2024–26 and Food Trucks International 2021–26; «Show all 5 roles» opens Chiky Pop 2022–23, MOBBIT since 2018 and M3anyi & Gray Museum since 2017.",
-   "Services & skills (after Before/After): the 3D studio model sits on top (six rooms: 3D room, Photo studio, AI lab, Identity & print, Content room, Garden). Tap a room on the model and its tab opens; tap a tab and the camera flies to its room. Five tabs (Brand, Content, Photo & AI, 3D & spaces, Build), an icon and one line per service, one button per tab. Inside a room the orange dots open the real piece of work.",
-   "The studio (top of Services & skills), 3D room: exterior concept for the UK, drafting-table plans, material library, a whole-street site model.",
-   "The studio (top of Services & skills), Photo studio: the Lamsa Art Bath Set on the table, two cameras on two colourways, the retouched ad image, clear plastic under a softbox.",
-   "The studio (top of Services & skills), AI lab: a campaign on four screens, the robot where every AI model is tested, a frame from an @i2mriky reel.",
-   "The studio (top of Services & skills), Identity & print: M3anyi and Gray Museum on the board, the El Partyta brand book, the Lamsa carton (its caption opens the carton in live 3D), the Oakmere uniform concept.",
-   "The studio (top of Services & skills), Content room: the M3anyi feed, an @i2mriky reel on the timeline, a client post on the calendar wall, the voice booth (his voice on the Golden Home reel), insights.",
-   "The studio (top of Services & skills), Garden: landscape and outdoor designs.",
+   "Services & skills (after Work by sector): five rows (Brand, Content, Photo & AI, 3D & spaces, Build), each with three images of his real work and its skills; tap a row and a sheet opens with all its skills, six real projects that open when tapped, and one button. Photo & AI also holds the Before/After slider. 26 skills in all. The 3D studio model is no longer on the page.",
    "In motion: every film on the site in one wall, 64 films (reels, 3D films, AI product films, concept films, El Partyta trailers), each in its own shape (tall ones tall, wide ones wide); swipe sideways, the first one plays by itself and is different every visit; tap any film and it opens big with sound and its title, Prev/Next, and «Open the project» when it belongs to one; close and it goes back to its spot.",
-   "Work by sector (after High scores): picks by industry in tabs (Food & drink, Real estate & architecture, Fashion & beauty, Health & clinics, Hospitality & tourism, Tech & delivery, Fintech, Industry & trade, Sports & education, Media), shuffled on every visit; not the full list. Each card cross-fades through 3 images with a one-line result; opening it shows a result card, then the images and videos. \"Concept\" = Nour's own idea, \"Pitch\" = a proposal that did not close. Includes live 3D models (Tomouh) and 41 short video clips inside the projects (cards with ▶): Golden Home reels, Lamsa reels, M3anyi animated tales, the El Partyta trailer, DIA 3D films and on-site reels, and a card of ten @i2mriky reels built on his own engine. Each card shows the brand's logo (concept AI campaigns show an AI badge, Kids Stories the NM* mark, the short film its title lettering). Design-itude Associates work is split by project and every card says 'UK · with Design-itude Associates' (Sakan Misr says Egypt). Some projects show a wide card under the result card: Tooth Taj (Health & clinics, Concept) shows its WhatsApp bot Taji as a chat that plays message by message. Masam (Health & clinics, Concept, skin clinic in Riyadh) opens with Interior first (9 spaces of the clinic he designed, one walk-through), then the 6 posts and a reel mixed. Al Bunt (Hospitality & tourism, Concept, boutique hotel in Jeddah) opens with its reel, then «The room by its name» (6 room touchpoints carrying the room's name), «The house» (6 spaces he designed), then the 10 posts; its result card has a «Live booking page ↗» button that opens https://i2mriky.github.io/al-bunt/. Lamsa Plast (Industry & trade) opens with the Art Bath Set carton in live 3D: drag to turn it, the button unfolds it into the flat die-line (red = cut, green = fold) and folds it back; the gallery adds the flat die-line and the Aqua Polo label. Mazad Line opens on its Alpha Tape box. Daffa (Hospitality & tourism, Concept, family boat trips in Hurghada) opens with its reel «the jump», then «Safety on the dock» (9 applications), «The stand · Arabian Travel Market, Dubai» (a before/after slider: drag between the 3D model and the photo, 6 views on small thumbs, then the walk-through clip and a close-up), then the 9 posts. Fintech: Shaqa Omry (Concept, the jameya savings app) opens with its reel, then «The app» (6 screens, one story) and the 9 posts with a second reel; Sahalat (Pitch) shows 3 posts, a reel cover and the client's old feed as the before. Sports & education: Wba3dein? (Concept, the Arabic reading app for Gulf kids) opens with its reel «the fork», then «Applications» (8: the fork screen, his printed book, the parent's phone, the box, a bus shelter, a bookmark, his shelf, bedtime) and «Posts & reels» (9 posts, both reels, the logo); its reel is also in In motion.",
-   "Full house: a 3D house built in 7 stages, each with the real Lamsa work: idea, brand kit (their existing logo), art direction, studio shoot, ads and posts, reels, packaging. Ends with 'Book a brand consult'.",
+   "Work by sector (the second section, right after the first screen) opens with six featured real-client projects in big swipe cards: a new mix on every visit, at most one per industry, picked from Chiky Pop, Dina Farms, Golden Home, Adams & More (UK), TAGG, El Partyta, DROP, Lamsa Plast, Tomouh, Ezz Al Jezzera kits, M3anyi and Gray Museum; tap a card and the project opens. Under them «Or pick your industry» shows all 10 industries as buttons (Food & drink, Real estate & architecture, Fashion & beauty, Health & clinics, Hospitality & tourism, Tech & delivery, Fintech, Industry & trade, Sports & education, Media); tapping one opens that industry's cards, shuffled on every visit; not the full list. Each card cross-fades through 3 images with a one-line result; opening it shows a result card, then the images and videos. \"Concept\" = Nour's own idea, \"Pitch\" = a proposal that did not close. Includes live 3D models (Tomouh) and 41 short video clips inside the projects (cards with ▶): Golden Home reels, Lamsa reels, M3anyi animated tales, the El Partyta trailer, DIA 3D films and on-site reels, and a card of ten @i2mriky reels built on his own engine. Each card shows the brand's logo (concept AI campaigns show an AI badge, Kids Stories the NM* mark, the short film its title lettering). Design-itude Associates work is split by project and every card says 'UK · with Design-itude Associates' (Sakan Misr says Egypt). Some projects show a wide card under the result card: Tooth Taj (Health & clinics, Concept) shows its WhatsApp bot Taji as a chat that plays message by message. Masam (Health & clinics, Concept, skin clinic in Riyadh) opens with Interior first (9 spaces of the clinic he designed, one walk-through), then the 6 posts and a reel mixed. Al Bunt (Hospitality & tourism, Concept, boutique hotel in Jeddah) opens with its reel, then «The room by its name» (6 room touchpoints carrying the room's name), «The house» (6 spaces he designed), then the 10 posts; its result card has a «Live booking page ↗» button that opens https://i2mriky.github.io/al-bunt/. Lamsa Plast (Industry & trade) opens with the Art Bath Set carton in live 3D: drag to turn it, the button unfolds it into the flat die-line (red = cut, green = fold) and folds it back; the gallery adds the flat die-line and the Aqua Polo label. Mazad Line opens on its Alpha Tape box. Daffa (Hospitality & tourism, Concept, family boat trips in Hurghada) opens with its reel «the jump», then «Safety on the dock» (9 applications), «The stand · Arabian Travel Market, Dubai» (a before/after slider: drag between the 3D model and the photo, 6 views on small thumbs, then the walk-through clip and a close-up), then the 9 posts. Fintech: Shaqa Omry (Concept, the jameya savings app) opens with its reel, then «The app» (6 screens, one story) and the 9 posts with a second reel; Sahalat (Pitch) shows 3 posts, a reel cover and the client's old feed as the before. Sports & education: Wba3dein? (Concept, the Arabic reading app for Gulf kids) opens with its reel «the fork», then «Applications» (8: the fork screen, his printed book, the parent's phone, the box, a bus shelter, a bookmark, his shelf, bedtime) and «Posts & reels» (9 posts, both reels, the logo); its reel is also in In motion.",
+   "Full house: a 3D house built in 7 stages with the real Lamsa work; it now opens on the finished, lit house (stage 7) and the visitor can step back through idea, brand kit, art direction, studio shoot, ads and posts, reels, packaging. Ends with 'Book a brand consult'.",
    "Portfolios (after Experience): his three decks as three rows with an icon each: Creative Direction, AI Creative Direction, Content & Copywriting.",
    "Games (end of the page): El Partyta (20+ games, 3,000+ cards, live in 177 countries) with Google Play and the web version, then Brief Catcher and Rally that open full screen and play right here, then «Also running»: Mobbit, What if World, Ghost Labs, Kshaf, Kalam w Khalas.",
-   "My pages (after In motion): the M3anyi card first: 9.85M+ organic views in 30 days, Instagram / TikTok / Pinterest on one line, a live 30-day chart with today's views ticking, and five of its posts; «Open» shows M3anyi in its own colours: the full numbers (90 days, Instagram or TikTok), 90.7K followers, the 1.28M post, its links and all its posts in one big slider. Then Gray Museum (opens the same way, its AI art in a slider) and @i2mriky, then 12 client feeds as circles (Golden Home, Burger Tower, Lamsa, ASAS, El Partyta, Zahret, Haifaa, Kshaf, Shero, DIA, Khan El Moez, Chiky Pop): tap one and its feed opens with tabs to switch between them; tap any post to open it.",
-   "Ask NM* itself (v14.19): when the chat reaches the «Ready for Nour» card, the green button sends the brief on WhatsApp; under it a visitor who is busy or has no WhatsApp can leave a number and Nour calls them back (number goes to Nour only). The privacy page (privacy.html, Arabic and English) says what is kept and for how long."
+   "My pages (after In motion): the M3anyi card first: about 12.4M organic views in 30 days, Instagram / TikTok / Pinterest on one line, a live 30-day chart with today's views ticking, and five of its posts; «Open» shows M3anyi in its own colours: the full numbers (90 days, Instagram or TikTok), 116.5K followers, the 2.2M post, its links and all its posts in one big slider. Then Gray Museum (opens the same way, its AI art in a slider) and @i2mriky, then 12 client feeds as circles (Golden Home, Burger Tower, Lamsa, ASAS, El Partyta, Zahret, Haifaa, Kshaf, Shero, DIA, Khan El Moez, Chiky Pop): tap one and its feed opens with tabs to switch between them; tap any post to open it.",
+   "Ask NM* itself (v14.19): when the chat reaches the «Ready for Nour» card, the green button sends the brief on WhatsApp; under it a visitor who is busy or has no WhatsApp can leave a number and Nour calls them back (number goes to Nour only). The privacy page (privacy.html, Arabic and English) says what is kept and for how long.",
+   "«What brings you here?» (v14.25): once, after the first screen, a small card asks: I have a project (the page puts Work by sector, Services, Full house and Contact first), I'm hiring (Experience, High scores, Work, CV & contact first) or Just looking (the full tour). ✕ = the full tour. The pick shows as a bar under the menu with «change». Visitors from a personal ?to= link never see it."
   ],
   "works": [
    {
@@ -1645,7 +1640,7 @@
    {
     "id": "m3anyi",
     "title": "M3anyi · content",
-    "line": "1.28M views on one post, no ads",
+    "line": "2.2M views on one post, no ads",
     "img": "assets/st-feed.jpg",
     "go": "m:m3"
    },
@@ -1792,7 +1787,21 @@
   ]
  },
  "archive": {
-  "enabled": true
+  "enabled": true,
+  "feat": [
+   "chiky-pop",
+   "dina-farms",
+   "golden-home",
+   "dia-adams-more",
+   "tagg",
+   "el-partyta",
+   "drop",
+   "lamsa",
+   "tomouh-3d",
+   "ezz-al-jezzera",
+   "m3anyi",
+   "gray-museum"
+  ]
  },
  "pages": {
   "title": "Pages & feeds",
@@ -2008,7 +2017,7 @@
       "posts"
      ],
      [
-      "51.2K",
+      "61.2K",
       "followers"
      ]
     ],
@@ -2931,7 +2940,7 @@
  "skills": {
   "enabled": true,
   "title": "Services & skills",
-  "note": "Six rooms, one studio. Tap a room or a tab.",
+  "note": "Five things I do. Tap one to see the work.",
   "groups": [
    {
     "id": "brand",
@@ -2966,6 +2975,49 @@
       "deck",
       "Pitch decks",
       "The deck and the work inside it"
+     ]
+    ],
+    "thumbs": [
+     "tagg/05",
+     "chiky-pop/09",
+     "mazad-line/01"
+    ],
+    "work": [
+     [
+      "tagg",
+      "TAGG",
+      "tagg/05",
+      ""
+     ],
+     [
+      "chiky-pop",
+      "Chiky Pop",
+      "chiky-pop/09",
+      ""
+     ],
+     [
+      "mazad-line",
+      "Mazad Line",
+      "mazad-line/01",
+      ""
+     ],
+     [
+      "lamsa",
+      "Lamsa Plast",
+      "lamsa/p01",
+      ""
+     ],
+     [
+      "ezz-al-jezzera",
+      "Ezz Al Jezzera",
+      "ezz-al-jezzera/01",
+      ""
+     ],
+     [
+      "kshaf",
+      "Kshaf",
+      "kshaf/09",
+      ""
      ]
     ]
    },
@@ -3008,6 +3060,49 @@
       "Insights & reports",
       "What worked, and what's next"
      ]
+    ],
+    "thumbs": [
+     "m3anyi/02",
+     "i2mriky-reels/r01",
+     "golden-home/01"
+    ],
+    "work": [
+     [
+      "m3anyi",
+      "M3anyi",
+      "m3anyi/02",
+      ""
+     ],
+     [
+      "golden-home",
+      "Golden Home",
+      "golden-home/01",
+      ""
+     ],
+     [
+      "i2mriky-reels",
+      "@i2mriky reels",
+      "i2mriky-reels/r01",
+      ""
+     ],
+     [
+      "dia-social",
+      "DIA · Social & content",
+      "dia-social/04",
+      ""
+     ],
+     [
+      "asas",
+      "ASAS",
+      "asas/01",
+      ""
+     ],
+     [
+      "dii-reels",
+      "DII Photography · reels",
+      "dii-reels/c1",
+      ""
+     ]
     ]
    },
    {
@@ -3015,8 +3110,8 @@
     "name": "Photo & AI",
     "line": "The real product, in any world.",
     "btn": {
-     "label": "Drag the before/after",
-     "go": "reveal"
+     "label": "Plan a shoot with Ask NM*",
+     "ask": "I need product photos and an AI campaign for my product."
     },
     "items": [
      [
@@ -3043,6 +3138,49 @@
       "frame",
       "Key art & posters",
       "Films, launches, events"
+     ]
+    ],
+    "thumbs": [
+     "ai-super-soda/01",
+     "gray-museum/02",
+     "lamsa/p01"
+    ],
+    "work": [
+     [
+      "ai-super-soda",
+      "Super Soda",
+      "ai-super-soda/01",
+      "Concept"
+     ],
+     [
+      "gray-museum",
+      "Gray Museum",
+      "gray-museum/02",
+      ""
+     ],
+     [
+      "lamsa",
+      "Lamsa Plast",
+      "lamsa/p01",
+      ""
+     ],
+     [
+      "ai-gold-necklace",
+      "Gold necklace",
+      "ai-gold-necklace/06",
+      "Concept"
+     ],
+     [
+      "ai-armaf-mandarin",
+      "Armaf Odyssey Mandarin",
+      "ai-armaf-mandarin/05",
+      "Concept"
+     ],
+     [
+      "hesham-marcelo-film",
+      "Mostafa · Short film",
+      "hesham-marcelo-film/06",
+      ""
      ]
     ]
    },
@@ -3080,6 +3218,49 @@
       "3D films",
       "Walkthroughs and reveals"
      ]
+    ],
+    "thumbs": [
+     "dia-adams-more/c1",
+     "dia-pleasant-drive/01",
+     "tomouh-3d/04"
+    ],
+    "work": [
+     [
+      "dia-adams-more",
+      "Adams & More",
+      "dia-adams-more/c1",
+      ""
+     ],
+     [
+      "dia-pleasant-drive",
+      "Pleasant Drive",
+      "dia-pleasant-drive/01",
+      ""
+     ],
+     [
+      "tomouh-3d",
+      "Tomouh · 3D product models",
+      "tomouh-3d/04",
+      ""
+     ],
+     [
+      "dia-princess-road",
+      "Princess Road",
+      "dia-princess-road/c1",
+      ""
+     ],
+     [
+      "dia-umami",
+      "Umami",
+      "dia-umami/01",
+      ""
+     ],
+     [
+      "george-street",
+      "George Street, Stage 03",
+      "george-street/03",
+      ""
+     ]
     ]
    },
    {
@@ -3115,6 +3296,49 @@
       "rocket",
       "Launch plans",
       "Strategy, ads and the first 90 days"
+     ]
+    ],
+    "thumbs": [
+     "el-partyta/p03",
+     "kshaf/09",
+     "albunt/a1"
+    ],
+    "work": [
+     [
+      "el-partyta",
+      "El Partyta",
+      "el-partyta/p03",
+      ""
+     ],
+     [
+      "kshaf",
+      "Kshaf",
+      "kshaf/09",
+      ""
+     ],
+     [
+      "albunt",
+      "Al Bunt",
+      "albunt/a1",
+      "Concept"
+     ],
+     [
+      "drop",
+      "DROP Ride App",
+      "drop/05",
+      ""
+     ],
+     [
+      "my-order",
+      "My Order",
+      "my-order/03",
+      ""
+     ],
+     [
+      "snapleap",
+      "Snapleap Express",
+      "snapleap/03",
+      ""
      ]
     ]
    }
